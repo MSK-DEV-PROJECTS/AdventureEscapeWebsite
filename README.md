@@ -1,15 +1,15 @@
 
 <div align="center">
 
-<h1 style="color:#D6A84F;">ADVENTURE ESCAPE SA</h1>
+# ADVENTURE ESCAPE SA
 
-<h3>Explore More. Experience Adventure.</h3>
+### Explore More. Experience Adventure.
 
-<p>Discover South Africa, one adventure at a time.</p>
+Discover South Africa, one adventure at a time.
 
-<img src="https://img.shields.io/badge/HTML-71.2%25-A64B2A?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS-15.5%25-6E3828?style=for-the-badge&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-13.3%25-D6A84F?style=for-the-badge&logo=javascript&logoColor=24170F">
+![HTML](https://img.shields.io/badge/HTML-71.2%25-A64B2A?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-15.5%25-6E3828?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-13.3%25-D6A84F?style=for-the-badge&logo=javascript&logoColor=24170F)
 
 </div>
 
@@ -21,20 +21,18 @@
 
 The platform allows visitors to explore experiences, discover destinations, view accommodation options and access important visitor information.
 
-It also includes a booking calculator, customer account functionality and integration with the Expo booking API.
-
-The website follows a warm adventure-inspired visual identity using dark brown, russet, gold and cream.
+The website also includes a booking calculator, customer account functionality and integration with the Expo booking API.
 
 ## Brand Identity
 
-| Colour | Hex Code | Usage |
-|---|---|---|
-| Dark Brown | `#2B1B16` | Main backgrounds |
-| Russet | `#A64B2A` | Primary accents |
-| Warm Gold | `#D6A84F` | Highlights |
-| Warm Cream | `#F4EBDD` | Light backgrounds |
+| Colour | Hex Code |
+|---|---|
+| Dark Brown | `#2B1B16` |
+| Russet | `#A64B2A` |
+| Warm Gold | `#D6A84F` |
+| Warm Cream | `#F4EBDD` |
 
-## Features
+## Key Features
 
 ### Website Navigation
 - Home page
@@ -71,8 +69,8 @@ The website follows a warm adventure-inspired visual identity using dark brown, 
 
 ### Responsive Design
 - User-friendly layouts
-- Consistent website styling
-- Responsive page presentation
+- Responsive website presentation
+- Consistent visual styling
 - Accessible navigation
 
 ---
@@ -103,7 +101,7 @@ AdventureEscapeWebsite/
 │   └── Website stylesheets
 │
 ├── images/
-│   └── Images and visual assets
+│   └── adventure-escape-logo.png
 │
 ├── js/
 │   └── JavaScript functionality
@@ -149,7 +147,7 @@ AdventureEscapeWebsite/
 ### Requirements
 
 - Visual Studio Code
-- Google Chrome or another modern browser
+- Modern web browser
 - Local development server
 - Access to the deployed booking API for API-connected features
 
@@ -177,6 +175,7 @@ For Vercel deployment:
 4. Redeploy the website.
 
 The API is responsible for:
+
 - Booking validation
 - Availability checks
 - Booking processing
@@ -199,6 +198,8 @@ Customers must verify their email addresses before signing in.
 
 Authenticated customers can view their booking history through the server API.
 
+The website and Expo application share account and booking records when they use the same API origin.
+
 ## Deployment
 
 The repository includes:
@@ -208,11 +209,11 @@ The repository includes:
 
 Before deployment:
 
-1. Verify the configuration files.
+1. Verify configuration files.
 2. Configure the required environment variables.
 3. Ensure HTTPS is enabled for the API.
 4. Add the website origin to the API's allowed origins.
-5. Test the registration and booking processes.
+5. Test registration and booking functionality.
 
 ---
 
@@ -228,14 +229,14 @@ Before deployment:
 
 ## Future Improvements
 
-- Enhanced customer dashboard.
-- Improved booking management.
-- Additional South African destinations.
-- Interactive adventure gallery.
-- Online payment integration.
-- Booking notifications.
-- Advanced analytics and reporting.
-- Improved mobile experience.
+- Enhanced customer dashboard
+- Improved booking management
+- Additional South African destinations
+- Interactive adventure gallery
+- Online payment integration
+- Booking notifications
+- Advanced analytics and reporting
+- Improved mobile experience
 
 ## Contributing
 
@@ -249,7 +250,7 @@ Contributions and improvements are welcome.
 
 ---
 
-<!-- ================= FOOTER ================= -->
+<!-- ================ ADVENTURE ESCAPE SA FOOTER ================ -->
 
 <div align="center">
 
@@ -257,55 +258,45 @@ Contributions and improvements are welcome.
 <tr>
 <td align="center" bgcolor="#2B1B16">
 
-<h1>
-<font color="#D6A84F">ADVENTURE ESCAPE SA</font>
-</h1>
+<br>
+
+<img
+src="images/adventure-escape-logo.png"
+alt="Adventure Escape SA Logo"
+width="280"
+/>
+
+<h2>
+ADVENTURE ESCAPE SA
+</h2>
 
 <h3>
-<font color="#F4EBDD">EXPLORE MORE. EXPERIENCE ADVENTURE.</font>
+Explore more. Experience adventure.
 </h3>
 
 <p>
-<font color="#F4EBDD">
 Discover South Africa, one adventure at a time.
-</font>
 </p>
 
 <br>
 
-<img src="https://img.shields.io/badge/ADVENTURE-RUSSET-A64B2A?style=for-the-badge">
-<img src="https://img.shields.io/badge/EXPLORATION-GOLD-D6A84F?style=for-the-badge">
-<img src="https://img.shields.io/badge/EXPERIENCE-CREAM-F4EBDD?style=for-the-badge">
+<hr>
 
-<br><br>
+<p>
+© 2026 Adventure Escape SA. All rights reserved.
+</p>
 
-<table width="100%" cellpadding="12" cellspacing="0">
-<tr>
-<td align="center" bgcolor="#A64B2A">
-<font color="#FFFFFF">
-<b>YOUR JOURNEY STARTS HERE</b>
-</font>
-</td>
-</tr>
-</table>
+<p>
+Website documentation · Built with HTML, CSS and JavaScript
+</p>
 
 <br>
-
-<font color="#F4EBDD">
-© 2026 Adventure Escape SA. All Rights Reserved.
-</font>
-
-<br>
-
-<font color="#D6A84F">
-Website Documentation | HTML5 | CSS3 | JavaScript
-</font>
-
-<br><br>
 
 <a href="#adventure-escape-sa">
-<font color="#D6A84F">↑ BACK TO TOP</font>
+<b>↑ Back to top</b>
 </a>
+
+<br><br>
 
 </td>
 </tr>
@@ -313,7 +304,7 @@ Website Documentation | HTML5 | CSS3 | JavaScript
 
 </div>
 
-<!-- =============== END FOOTER =============== -->
+<!-- ================= END FOOTER ================= -->
 
 ---
 
